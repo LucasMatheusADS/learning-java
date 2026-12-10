@@ -1,4 +1,4 @@
-public class ex001 {
+public class Ex001 {
   public static void main(String[] args) {
     int numero = 31;
     int sucessor = numero + 1;
