@@ -1,4 +1,4 @@
-public class Ex31 {
+public class Ex031 {
   public static void main(String[] args) {
     char[][] tabuleiro = {
         { 'X', 'O', 'X' },
