@@ -5,9 +5,9 @@ public class Ex31 {
         { 'O', 'X', 'O' },
         { 'O', 'X', 'X' }
     };
-    for (char[] mostrar : tabuleiro) {
-      for (char letras : mostrar) {
-        System.out.print("| " + letras + " |");
+    for (char[] linha : tabuleiro) {
+      for (char casa : linha) {
+        System.out.print("| " + casa + " |");
       }
       System.out.println("");
     }
