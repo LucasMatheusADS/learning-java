@@ -17,19 +17,11 @@ public class CarroTeste {
     carro2.ano = 2015;
     carro2.cor = "Vermelho";
 
-    System.out.println("Carro1: ");
-    System.out.println("Marca: " + carro1.marca);
-    System.out.println("Modelo: " + carro1.modelo);
-    System.out.println("Ano: " + carro1.ano);
-    System.out.println("Cor: " + carro1.cor);
+    carro1.mostrarFicha();
 
     System.out.println("---------");
 
-    System.out.println("Carro2: ");
-    System.out.println("Marca: " + carro2.marca);
-    System.out.println("Modelo: " + carro2.modelo);
-    System.out.println("Ano: " + carro2.ano);
-    System.out.println("Cor: " + carro2.cor);
+    carro2.mostrarFicha();
 
   }
 }
