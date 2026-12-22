@@ -7,6 +7,7 @@ public class PersonagemTeste {
     Personagem ted = new Personagem();
     Personagem merlin = new Personagem();
     Personagem robin = new Personagem();
+    Personagem lucas = new Personagem();
 
     ted.nome = "Ted";
     ted.classe = "Guerreiro";
@@ -26,29 +27,30 @@ public class PersonagemTeste {
     robin.vida = 100;
     robin.forca = 15;
 
-    System.out.println("Personagem: 1 ");
-    System.out.println("Nome: " + ted.nome);
-    System.out.println("Classe: "+ ted.classe);
-    System.out.println("Nivel: "+ ted.nivel);
-    System.out.println("Vida: "+ ted.vida);
-    System.out.println("Forca: "+ ted.forca);
+    lucas.nome = "Lucas";
+    lucas.classe = "Bandido";
+    lucas.nivel = 20;
+    lucas.vida = 50;
+    lucas.forca = 15;
+
+    ted.mostrarFicha();
 
     System.out.println("----------------------");
 
-    System.out.println("Personagem: 2 ");
-    System.out.println("Nome: "+ merlin.nome);
-    System.out.println("Classe: "+merlin.classe);
-    System.out.println("Nivel: "+merlin.nivel);
-    System.out.println("Vida: "+merlin.vida);
-    System.out.println("Forca: "+merlin.forca);
+    merlin.mostrarFicha();
 
     System.out.println("----------------------");
 
-    System.out.println("Personagem: 3 ");
-    System.out.println("Nome: "+robin.nome);
-    System.out.println("Classe: "+robin.classe);
-    System.out.println("Nivel: "+robin.nivel);
-    System.out.println("Vida: "+robin.vida);
-    System.out.println("Forca: "+robin.forca);
+    robin.mostrarFicha();
+
+    System.out.println("----------------------");
+
+    lucas.mostrarFicha();
+    lucas.receberDano(30);
+    if(lucas.estaVivo()){
+      System.out.println("Esta vivo");
+    }else{
+      System.out.println("Esta morto");
+    }
   }
 }
