@@ -10,5 +10,6 @@ public class Produto {
     System.out.println("Preco: " + this.preco);
     System.out.println("Quantidade: " + this.quantidade);
     System.out.println("---------------------------------------");
+
   }
-}
+  }
